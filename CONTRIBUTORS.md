@@ -20,7 +20,7 @@ If you've made a contribution (code, documentation, ideas, bug reports, etc.), y
 
 ### Code Contributors
 
-*None yet - be the first!*
+- **Claude** (Anthropic) - AI pair programmer
 
 ### Documentation & Improvement Contributors
 
